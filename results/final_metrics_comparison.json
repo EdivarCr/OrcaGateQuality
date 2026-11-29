@@ -2,37 +2,85 @@
   "all_classes": {
     "CBO": {
       "mean_before": 2.94,
-      "mean_after": 3.17
+      "mean_after": 3.17,
+      "median_before": 2.0,
+      "median_after": 3.0,
+      "stdev_before": 2.6,
+      "stdev_after": 2.5,
+      "max_before": 12.0,
+      "max_after": 12.0
     },
     "WMC": {
       "mean_before": 13.0,
-      "mean_after": 15.6
+      "mean_after": 15.6,
+      "median_before": 10.0,
+      "median_after": 15.0,
+      "stdev_before": 9.83,
+      "stdev_after": 11.69,
+      "max_before": 45.0,
+      "max_after": 47.0
     },
     "LCOM": {
       "mean_before": 30.91,
-      "mean_after": 36.0
+      "mean_after": 36.0,
+      "median_before": 4.0,
+      "median_after": 4.0,
+      "stdev_before": 73.21,
+      "stdev_after": 78.14,
+      "max_before": 318.0,
+      "max_after": 318.0
     },
     "CyclomaticComplexity": {
       "mean_before": 3.0,
-      "mean_after": 3.14
+      "mean_after": 3.14,
+      "median_before": 2.0,
+      "median_after": 3.0,
+      "stdev_before": 2.2,
+      "stdev_after": 1.83,
+      "max_before": 9.0,
+      "max_after": 8.0
     }
   },
   "refactored_only": {
     "CBO": {
       "mean_before": 2.5,
-      "mean_after": 3.0
+      "mean_after": 3.0,
+      "median_before": 2.0,
+      "median_after": 2.5,
+      "stdev_before": 1.79,
+      "stdev_after": 1.55,
+      "max_before": 6.0,
+      "max_after": 5.0
     },
     "WMC": {
       "mean_before": 15.06,
-      "mean_after": 20.75
+      "mean_after": 20.75,
+      "median_before": 15.0,
+      "median_after": 21.0,
+      "stdev_before": 7.13,
+      "stdev_after": 9.89,
+      "max_before": 23.0,
+      "max_after": 47.0
     },
     "LCOM": {
       "mean_before": 21.88,
-      "mean_after": 33.0
+      "mean_after": 33.0,
+      "median_before": 3.0,
+      "median_after": 3.5,
+      "stdev_before": 51.76,
+      "stdev_after": 67.18,
+      "max_before": 209.0,
+      "max_after": 271.0
     },
     "CyclomaticComplexity": {
       "mean_before": 3.62,
-      "mean_after": 3.94
+      "mean_after": 3.94,
+      "median_before": 3.5,
+      "median_after": 4.0,
+      "stdev_before": 2.78,
+      "stdev_after": 1.98,
+      "max_before": 9.0,
+      "max_after": 8.0
     }
   }
 }
